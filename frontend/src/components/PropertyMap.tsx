@@ -59,7 +59,7 @@ export default function PropertyMap({ lat, lon, address, safetyScore = 65 }: Pro
     setLoading(true);
     setError(null);
 
-    fetch(`http://localhost:8000/api/map-features?lat=${lat}&lon=${lon}&radius=300&safety_score=${safetyScore}&address=${encodeURIComponent(stableAddress)}`)
+    fetch(`https://innovahack-01.onrender.com/api/map-features?lat=${lat}&lon=${lon}&radius=300&safety_score=${safetyScore}&address=${encodeURIComponent(stableAddress)}`)
       .then(res => {
         if (!res.ok) throw new Error("Failed to fetch map features");
         return res.json();
@@ -220,8 +220,8 @@ export default function PropertyMap({ lat, lon, address, safetyScore = 65 }: Pro
         className="w-full h-full min-h-[480px]"
       >
         <TileLayer
-          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com">CARTO</a>'
-          url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a>
+          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
 
         {/* Real OSM Building/Road GeoJSON Layer — labels on hover only */}
