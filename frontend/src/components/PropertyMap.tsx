@@ -220,8 +220,10 @@ export default function PropertyMap({ lat, lon, address, safetyScore = 65 }: Pro
         className="w-full h-full min-h-[480px]"
       >
         <TileLayer
-          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a>
-          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+          attribution="Tiles &copy; Esri &mdash; Sources: Esri, HERE, Garmin, OpenStreetMap contributors"
+          url="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}"
+          maxNativeZoom={16}
+          maxZoom={19}
         />
 
         {/* Real OSM Building/Road GeoJSON Layer — labels on hover only */}

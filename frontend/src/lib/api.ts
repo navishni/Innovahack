@@ -1,4 +1,4 @@
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+const API_BASE = "https://innovahack-01.onrender.com";
 
 // ─── TypeScript Interfaces (match backend Pydantic models exactly) ───────────
 
